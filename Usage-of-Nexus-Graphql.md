@@ -11,7 +11,9 @@ This project has chosen to use `rootTypes` as its standard. The advantage of `ex
 Rule of thumb: If the input has more than 3 arguments, create an `inputObjectType` inside of `typedefs.ts`. If the Input has less than 3 arguments you can define the argument types inline
 
 ## Defining graphql fields manually vs using nexus-prisma-plugin
-`nexus-prisma-plugin` provides with a lot of magic and great integration. However we should try to mostly define the graphql-fields manually. The plugin is quite mature, however it seems like it hasn't been updated in a while. Therefor we should use the plugin cautiously, even if it can save us a ton of type using it everywhere. In my opinion, we can use t.model when defining custom scalar types, such as `DateTime`, `Json` etc.
+`nexus-prisma-plugin` provides with a lot of magic and great integration. The plugin will read the prisma-schema and automatically convert them into fields which you can access with `t.model`. These prisma fields will automatically convert to corresponding graphql-types.
+
+However we should try to mostly define the graphql-fields manually. The plugin is quite mature, however it seems like it hasn't been updated in a while. Therefor we should use the plugin cautiously, even if it can save us a ton of type using it everywhere. In my opinion, we can use t.model when defining custom scalar types, such as `DateTime`, `Json` etc.
 
 ```typescript
 // Without plugin
