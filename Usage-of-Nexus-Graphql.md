@@ -39,7 +39,8 @@ In addition, we can also use it for simple relations such as One-To-One.
 
 ```typescript
 // Without plugin
-import { Participant as ParticipantModel } from '@prisma/client'; // Suffix the Prisma model type with `Model` so it doesnt clash with variables
+import { Participant as ParticipantModel } from '@prisma/client'; 
+// Suffix the Prisma model type with `Model` so it doesnt clash with variables
 
 export const Participant = objectType({
     name: 'Participant',
