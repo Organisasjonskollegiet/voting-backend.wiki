@@ -31,7 +31,7 @@ Above is an example of the project's desired structure. A few rules for the proj
 2. Each package includes an `index.ts` which exports everything from each of the files in rule 1.
 3. Each package should have a `__tests__` folder which includes tests for the corresponding package
 4. Each package can include additional files/folders for mocking, utils functions and etc. Utils functions, filtering and etc should be unit tested.
-5. If one file becomes too large, for example `query.ts` in the package 'votation'. One can make a folder named `query`, which includes an index files which exports the other files inside of the folder. For example:
+5. If a file becomes too large, create a folder with the filename and split the code up inside this folder. Below is an example if `query.ts` inside of the votation package becomes too large. `query/index.ts` should export its members content.
 ```
 src/schema/votation
 ├── index.ts
